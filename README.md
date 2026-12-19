@@ -1,8 +1,10 @@
-# Daily Sales Report (n8n)
+# Daily sales report
 
-An n8n workflow that runs every day, reads orders and prices from Google Sheets, merges them into one report, and sends it to Telegram.
+Join orders and prices from two Google Sheets tabs and send a daily Telegram summary. Product names must match exactly across both tabs.
 
-![Workflow overview](workflow-screenshot.png)
+[Workflow JSON](daily-sales-report.json) · [How it works](#how-it-works) · [Setup](#setup)
+
+![Daily schedule, two Google Sheets reads, merge step and Telegram report](workflow-screenshot.png)
 
 ## What it does
 
